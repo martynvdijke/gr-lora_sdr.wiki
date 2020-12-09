@@ -4,11 +4,11 @@ In the interleaving stage, codewords are interleaved so that in the end the chan
 
 For interleaving this looks something like this :
 
-![step2](../images/png/deinterleaver_v2.png) [1]
+![step2](images/png/deinterleaver_v2.png) [1]
 
 And for deinterleaving this looks like :
 
-![step2](../images/png/deinterleaver.png) [1]
+![step2](images/png/deinterleaver.png) [1]
 
 <!-- ![step2](../images/png/deinterleaver_v3.png)
 
