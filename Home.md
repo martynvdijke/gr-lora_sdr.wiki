@@ -1,7 +1,7 @@
 # Welcome to the gr-lora_sdr wiki!
 
 Here you will find high level overview of the project and more about the underlying theory of the project.
-In the blocks section you will find more information about the different blocks that are used in this project and their function.
+In the blocks section you will find more information about the different blocks [blocks](blocks.md) that are used in this project and their function.
 In [usage](usage.md) you will find some more information on how to use the project along with some examples.
 
 - [Welcome to the gr-lora_sdr wiki!](#welcome-to-the-gr-lora_sdr-wiki)
@@ -18,8 +18,6 @@ Most pictures from this wiki are taken from :
 > J. Tapparel, O. Afisiadis, P. Mayoraz, A. Balatsoukas-Stimming, and A. Burg, “An Open-Source LoRa Physical Layer Prototype on GNU Radio” [1]
 
 # General structure and information
-
-In this section a short recap will be given
 
 ## Transceiver
 
