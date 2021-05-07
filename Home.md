@@ -27,9 +27,9 @@ The CRAN architecture is a split into two parts a central server for dynamic dis
 - [Worker](https://github.com/martynvdijke/loudify-worker)
 
 To make this possible the following GNU Radio blocks are added to this fork.
-- [Whitening](frame_detector.md)
-- [Frame sender](frame_sender.md)
-- [Frame reciever](frame_reciever.md)
+- [Whitening](wiki/frame_detector.md)
+- [Frame sender](wiki/frame_sender.md)
+- [Frame reciever](wiki/frame_reciever.md)
 # General structure and information
 
 ## Transceiver
@@ -40,11 +40,11 @@ The stages of the transceiver are displayed in the following picture :
 
 For the transmitting side (Tx) these are :
 
-- [Whitening](whitening.md')
-- (Header and [CRC](crc.md))
-- [Hamming encoding](hamming.md)
-- [Interleaving](interleaver.md)
-- [Gray mapping](gray_code.md)
+- [Whitening](wiki/whitening.md)
+- (Header and [CRC]wiki/(crc.md))
+- [Hamming encoding](wiki/hamming.md)
+- [Interleaving](wiki/interleaver.md)
+- [Gray mapping](wiki/gray_code.md)
 - Modulation
 
 For the receiving side (Rx) these are :
@@ -63,7 +63,7 @@ The packet structure of the LoRa packet looks the following:
 
 ![packet-structure](images/png/packet-structure.png)[1]
 
-- Preamble : the preamble is mainly used for synchronization of the packets in time and in frequency, more about this in [synchronization](frame_sync.md)
+- Preamble : the preamble is mainly used for synchronization of the packets in time and in frequency, more about this in [synchronization](wiki/frame_sync.md)
 - Header : has optional info about the packet such as the length of the packet in bytes, the coding rate and the presence of CRC.
 - Payload : the actual payload data to be send or received.
 - CRC : is an optional extra manner in which the transmission errors can be further improved by adding cyclic redundancy check.
@@ -72,4 +72,4 @@ The packet structure of the LoRa packet looks the following:
 # Unit testing
 
 As from v0.1 there is basic unit testing and works most of the time (still WIP).
-More information can be found on [testing](testing.md)
+More information can be found on [testing](wiki/testing.md)
