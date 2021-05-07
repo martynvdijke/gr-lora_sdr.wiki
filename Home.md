@@ -27,9 +27,9 @@ The CRAN architecture is a split into two parts a central server for dynamic dis
 - [Worker](https://github.com/martynvdijke/loudify-worker)
 
 To make this possible the following GNU Radio blocks are added to this fork.
-- [Frame detector](../wiki/frame_detector.md)
-- [Frame sender](wiki/frame_sender.md)
-- [Frame reciever](wiki/frame_reciever.md)
+- [Frame detector](https://github.com/martynvdijke/gr-lora_sdr/wiki/frame_detector)
+- [Frame sender](https://github.com/martynvdijke/gr-lora_sdr/wiki/frame_sender)
+- [Frame reciever](https://github.com/martynvdijke/gr-lora_sdr/wiki/frame_reciever)
 # General structure and information
 
 ## Transceiver
@@ -40,11 +40,11 @@ The stages of the transceiver are displayed in the following picture :
 
 For the transmitting side (Tx) these are :
 
-- [Whitening](wiki/whitening.md)
-- (Header and [CRC]wiki/(crc.md))
-- [Hamming encoding](wiki/hamming.md)
-- [Interleaving](wiki/interleaver.md)
-- [Gray mapping](wiki/gray_code.md)
+- [Whitening](https://github.com/martynvdijke/gr-lora_sdr/wiki/whitening)
+- (Header and [CRC](https://github.com/martynvdijke/gr-lora_sdr/wiki/crc))
+- [Hamming encoding](https://github.com/martynvdijke/gr-lora_sdr/wiki/hamming)
+- [Interleaving](https://github.com/martynvdijke/gr-lora_sdr/wiki/interleaver)
+- [Gray mapping](https://github.com/martynvdijke/gr-lora_sdr/wiki/gray_code)
 - Modulation
 
 For the receiving side (Rx) these are :
