@@ -6,6 +6,7 @@ In [usage](usage.md) you will find some more information on how to use the proje
 
 - [Welcome to the gr-lora_sdr wiki!](#welcome-to-the-gr-lora_sdr-wiki)
 - [Acknowledgements](#acknowledgements)
+- [CRAN](#cran)
 - [General structure and information](#general-structure-and-information)
   - [Transceiver](#transceiver)
   - [Packet structure](#packet-structure)
@@ -17,6 +18,18 @@ Most pictures from this wiki are taken from :
 
 > J. Tapparel, O. Afisiadis, P. Mayoraz, A. Balatsoukas-Stimming, and A. Burg, “An Open-Source LoRa Physical Layer Prototype on GNU Radio” [1]
 
+# CRAN
+One of the major additions of this fork is an WIP CRAN (Cloud Radio Acces Network) architecture for LoRa called loudify (LoRa cloudified).For more information please look at the below links, but really short this CRAN architecture allows for clients to demodulate the LoRa frames using a central server. Conceptually this looks like the following.
+![cran-overview](images/plantuml/out/cran-overview-multiple.png)
+![cran-overview](images/plantuml/out/cran-overview-high.png)
+The CRAN architecture is a split into two parts a central server for dynamic discovery of both clients and workers and a worker. For more information on this vist :
+- [Server](https://github.com/martynvdijke/loudify-server)
+- [Worker](https://github.com/martynvdijke/loudify-worker)
+
+To make this possible the following GNU Radio blocks are added to this fork.
+- [Whitening](blocks/frame_detector.md)
+- [Frame sender](blocks/frame_sender.md)
+- [Frame reciever](blocks/frame_reciever.md)
 # General structure and information
 
 ## Transceiver
@@ -54,6 +67,7 @@ The packet structure of the LoRa packet looks the following:
 - Header : has optional info about the packet such as the length of the packet in bytes, the coding rate and the presence of CRC.
 - Payload : the actual payload data to be send or received.
 - CRC : is an optional extra manner in which the transmission errors can be further improved by adding cyclic redundancy check.
+
 
 # Unit testing
 
