@@ -27,7 +27,7 @@ The CRAN architecture is a split into two parts a central server for dynamic dis
 - [Worker](https://github.com/martynvdijke/loudify-worker)
 
 To make this possible the following GNU Radio blocks are added to this fork.
-- [Frame detector](../../wiki/frame_detector.md)
+- [Frame detector](../wiki/frame_detector.md)
 - [Frame sender](wiki/frame_sender.md)
 - [Frame reciever](wiki/frame_reciever.md)
 # General structure and information
